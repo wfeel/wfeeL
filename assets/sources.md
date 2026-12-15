@@ -1,0 +1,24 @@
+# Icons
+
+- [Python](https://cdn.simpleicons.org/python/858585) via Simple Icons
+- [C++](https://cdn.simpleicons.org/cplusplus/858585) via Simple Icons
+- [TypeScript](https://cdn.simpleicons.org/typescript/858585) via Simple Icons
+- [FastAPI](https://cdn.simpleicons.org/fastapi/858585) via Simple Icons
+- REST API (custom request and response symbol)
+- [PostgreSQL](https://cdn.simpleicons.org/postgresql/858585) via Simple Icons
+- [Redis](https://cdn.simpleicons.org/redis/858585) via Simple Icons
+- [Kafka](https://cdn.simpleicons.org/apachekafka/858585) via Simple Icons
+- [RabbitMQ](https://cdn.simpleicons.org/rabbitmq/858585) via Simple Icons
+- [Celery](https://github.com/simple-icons/simple-icons/blob/14.15.0/icons/celery.svg) via Simple Icons
+- [pytest](https://github.com/simple-icons/simple-icons/blob/14.15.0/icons/pytest.svg) via Simple Icons
+- [Linux](https://cdn.simpleicons.org/linux/858585) via Simple Icons
+- [Bash](https://cdn.simpleicons.org/gnubash/858585) via Simple Icons
+- [Git](https://cdn.simpleicons.org/git/858585) via Simple Icons
+- CI/CD (custom workflow symbol)
+- [Docker](https://github.com/simple-icons/simple-icons/blob/14.15.0/icons/docker.svg) via Simple Icons
+- [Kubernetes](https://cdn.simpleicons.org/kubernetes/858585) via Simple Icons
+- [Kustomize](https://kustomize.io/images/main_spritesheet.svg) via kustomize.io, adapted for monochrome display
+- [Flux](https://github.com/cncf/artwork/blob/main/projects/flux/icon/black/flux-icon-black.svg) via CNCF Artwork, monochrome
+- [Traefik](https://github.com/simple-icons/simple-icons/blob/14.15.0/icons/traefikproxy.svg) via Simple Icons
+- [Prometheus](https://cdn.simpleicons.org/prometheus/858585) via Simple Icons
+- [Grafana](https://cdn.simpleicons.org/grafana/858585) via Simple Icons
