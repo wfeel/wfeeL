@@ -7,6 +7,5 @@
 
 <p align="center">
   <img src="./assets/backend.svg" width="396" alt="Python, C++, TypeScript, FastAPI, REST API, PostgreSQL, Redis, Kafka, RabbitMQ, Celery, pytest"><br>
-  <img src="./assets/devops.svg" width="396" alt="Linux, Bash, Git, CI/CD, Docker, Kubernetes, Kustomize, Flux, Traefik, Prometheus, Grafana"><br>
-  <img src="./assets/activity.svg" width="396" alt="Weekly GitHub contributions over 52 weeks, with peak activity in red">
+  <img src="./assets/devops.svg" width="396" alt="Linux, Bash, Git, CI/CD, Docker, Kubernetes, Kustomize, Flux, Traefik, Prometheus, Grafana">
 </p>
